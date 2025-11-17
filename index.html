@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ERASMUS Blended Intensive Programme – Course Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Blended Intensive Programme at the University of Hamburg">
+  <style>
+    :root {
+      --accent: #a0001b; /* UHH-like red */
+      --bg-light: #f7f7f7;
+      --text-dark: #222;
+      --max-width: 1100px;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-dark);
+      line-height: 1.6;
+      background: white;
+    }
+    header {
+      background: var(--accent);
+      color: white;
+      padding: 1rem 1.5rem;
+    }
+    header .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    header h1 {
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+    header span {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    .hero {
+      background: var(--bg-light);
+      padding: 3rem 1.5rem 2rem;
+      border-bottom: 1px solid #ddd;
+    }
+    .hero .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 2.5fr) minmax(0, 1.5fr);
+      gap: 2rem;
+      align-items: center;
+    }
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+    }
+    .hero p.lead {
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+    .tag {
+      font-size: 0.8rem;
+      border-radius: 999px;
+      padding: 0.25rem 0.6rem;
+      border: 1px solid #ccc;
+      background: white;
+    }
+    .hero-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 0.75rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+      border: 1px solid #eee;
+      font-size: 0.95rem;
+    }
+    .hero-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+    }
+    .hero-card dl {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.3rem 0.75rem;
+    }
+    .hero-card dt {
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .hero-card dd {
+      margin: 0;
+    }
+    main {
+      padding: 2rem 1.5rem 3rem;
+    }
+    .section {
+      max-width: var(--max-width);
+      margin: 0 auto 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid #eee;
+    }
+    .section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+    .section h3 {
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      color: var(--accent);
+    }
+    .section p {
+      margin-bottom: 0.5rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+      margin-top: 0.3rem;
+    }
+    li {
+      margin-bottom: 0.25rem;
+    }
+    .two-column {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+      margin-top: 0.5rem;
+    }
+    .card {
+      background: var(--bg-light);
+      padding: 1rem;
+      border-radius: 0.75rem;
+      border: 1px solid #e2e2e2;
+      font-size: 0.96rem;
+    }
+    .card h4 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+      color: var(--accent);
+    }
+    .highlight {
+      background: #fff7f8;
+      border-left: 4px solid var(--accent);
+      padding: 0.9rem 1rem;
+      margin-top: 0.75rem;
+      border-radius: 0.5rem;
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      border-top: 1px solid #ddd;
+      padding: 1rem 1.5rem 2rem;
+      font-size: 0.85rem;
+      background: var(--bg-light);
+    }
+    footer .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 800px) {
+      .hero .container {
+        grid-template-columns: 1fr;
+      }
+      header .container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div>
+      <h1>University of Hamburg – Erasmus+ Blended Intensive Programme</h1>
+      <span>Institute of Geography · Chair of Terrestrial Remote Sensing</span>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div>
+      <h2>BIP: Remote Sensing & Geo-AI for Sustainable Land Systems</h2>
+      <p class="lead">
+        A short, intensive Erasmus+ course combining a virtual phase and a one-week on-site programme
+        in Hamburg, focused on satellite remote sensing, UAV data, and AI-based environmental analysis.
+      </p>
+      <p>
+        The course brings together students from at least three European universities to work on
+        real-world case studies of land degradation, drought, and ecosystem monitoring using state-of-the-art
+        geospatial tools.
+      </p>
+      <div class="tag-list">
+        <span class="tag">Master / advanced Bachelor</span>
+        <span class="tag">5–30 days physical mobility</span>
+        <span class="tag">Virtual + on-site</span>
+        <span class="tag">5 ECTS (indicative)</span>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>Quick Facts</h3>
+      <dl>
+        <dt>Physical week:</dt>
+        <dd>DD–DD Month YYYY, Hamburg (Germany)</dd>
+        <dt>Virtual phase:</dt>
+        <dd>Online sessions in Month–Month YYYY</dd>
+        <dt>Language:</dt>
+        <dd>English</dd>
+        <dt>ECTS:</dt>
+        <dd>5 (recommended, subject to home university)</dd>
+        <dt>Application deadline:</dt>
+        <dd>DD Month YYYY</dd>
+        <dt>Contact:</dt>
+        <dd><a href="mailto:NAME@uni-hamburg.de">NAME@uni-hamburg.de</a></dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<main>
+  <section class="section" id="overview">
+    <h3>Course Overview</h3>
+    <p>
+      This Blended Intensive Programme (BIP) introduces concepts and hands-on methods in
+      terrestrial remote sensing, geospatial data science, and environmental monitoring.
+      Students learn how to use satellite and in-situ data to analyse vegetation dynamics,
+      land degradation, and climate impacts across different landscapes.
+    </p>
+    <p>
+      The BIP combines an online preparatory phase with an intensive teaching week in Hamburg,
+      including lectures, computer labs, and group project work with students from partner universities.
+    </p>
+    <div class="highlight">
+      <strong>Blended Intensive Programme (Erasmus+):</strong>
+      Short physical mobility (5–30 days) combined with a virtual component, jointly designed
+      by at least three partner institutions from different programme countries.
+    </div>
+  </section>
+
+  <section class="section" id="learning-outcomes">
+    <h3>Learning Outcomes</h3>
+    <p>After completing the course, students will be able to:</p>
+    <ul>
+      <li>Explain key concepts of optical and radar remote sensing for land applications.</li>
+      <li>Process and visualise multi-sensor satellite data (e.g., Sentinel-1, Sentinel-2, Landsat) in cloud platforms.</li>
+      <li>Apply basic machine-learning workflows for environmental mapping and monitoring.</li>
+      <li>Interpret vegetation and drought indicators in the context of sustainable land management.</li>
+      <li>Work effectively in international, interdisciplinary project teams.</li>
+    </ul>
+  </section>
+
+  <section class="section" id="format">
+    <h3>Course Format & Schedule</h3>
+    <div class="two-column">
+      <div class="card">
+        <h4>Virtual Phase (online)</h4>
+        <ul>
+          <li>Introductory lecture(s) on remote sensing & BIP topic.</li>
+          <li>Short pre-recorded video inputs and reading material.</li>
+          <li>Hands-on tutorials (e.g., Google Earth Engine / QGIS).</li>
+          <li>Online meetings to prepare group projects.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Physical Week in Hamburg</h4>
+        <ul>
+          <li>Daily lecture & lab blocks (e.g., 9:00–16:00).</li>
+          <li>Guided project work in small international teams.</li>
+          <li>Guest talks and lab / campus visits.</li>
+          <li>Final presentations and feedback session.</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:0.75rem;">
+      A detailed day-by-day schedule will be provided to selected participants before the start of the course.
+    </p>
+  </section>
+
+  <section class="section" id="requirements">
+    <h3>Target Group & Requirements</h3>
+    <p>
+      The BIP is open to students who:
+    </p>
+    <ul>
+      <li>Are enrolled in a relevant Bachelor or Master programme (e.g., Geography, Earth/Environmental Sciences, Data Science, related fields).</li>
+      <li>Have a basic understanding of GIS and/or remote sensing (introductory level).</li>
+      <li>Are motivated to work in an international team and communicate in English.</li>
+    </ul>
+    <p>
+      Required level: B2 English (recommended). Basic programming experience (e.g., Python, JavaScript, R) is helpful but not mandatory.
+    </p>
+  </section>
+
+  <section class="section" id="ects">
+    <h3>ECTS, Workload & Assessment</h3>
+    <p>
+      The recommended workload corresponds to approximately <strong>5 ECTS</strong>, including:
+    </p>
+    <ul>
+      <li>Preparation and online activities during the virtual phase.</li>
+      <li>Full-time participation during the intensive week in Hamburg.</li>
+      <li>Final group project and short written or oral reflection (depending on home university regulations).</li>
+    </ul>
+    <p>
+      Recognition of ECTS and grading is handled by each student's home institution in line with Erasmus+ regulations and inter-institutional agreements.
+    </p>
+  </section>
+
+  <section class="section" id="application">
+    <h3>How to Apply</h3>
+    <p>
+      Students from partner universities should apply via their local Erasmus/International Office
+      and the course coordinators.
+    </p>
+    <p><strong>Application package (indicative):</strong></p>
+    <ul>
+      <li>Short motivation letter (max. 1 page).</li>
+      <li>Short CV (max. 2 pages).</li>
+      <li>Current transcript of records.</li>
+    </ul>
+    <p><strong>Selection criteria (indicative):</strong></p>
+    <ul>
+      <li>Academic background and fit to course topic.</li>
+      <li>Motivation and interest in international collaboration.</li>
+      <li>Balanced representation across partner universities and disciplines.</li>
+    </ul>
+    <p>
+      Please send your application documents as a single PDF to:
+      <a href="mailto:NAME@uni-hamburg.de">NAME@uni-hamburg.de</a>
+      by <strong>DD Month YYYY</strong>.
+    </p>
+  </section>
+<section class="section" id="bip-details">
+  <h3>Blended Intensive Programme (BIP) – Participation & Funding</h3>
+
+  <p>
+    This course is organised as an <strong>Erasmus+ Blended Intensive Programme (BIP)</strong>.
+    It combines a mandatory virtual phase with a short, 5-day physical mobility in early
+    September 2026.
+  </p>
+
+  <div class="highlight">
+    <strong>Planned participation:</strong><br>
+    20 students in total &mdash; 10 from the University of Hamburg and 10 from
+    Paris Lodron University of Salzburg (plus a small waiting list of substitutes).
+  </div>
+
+  <h4 style="margin-top:1rem;">Key organisational points</h4>
+  <ul>
+    <li>Physical mobility: <strong>5 days</strong> in early September 2026.</li>
+    <li>Students on a <strong>waiting list</strong> (substitutes) are possible; they should be documented early.</li>
+    <li>The selection of UHH students is carried out by the faculty staff.</li>
+    <li>The final list of selected students (including substitutes) is sent to <strong>Nadine Stäcker</strong>.</li>
+    <li>Mobility is administered via <em>Mobility Online</em> and managed by <strong>Jana</strong>.</li>
+    <li><strong>Sonja Kanemaki</strong> is the responsible contact person for BIP matters in Geography.</li>
+  </ul>
+
+  <h4 style="margin-top:1rem;">What is a Blended Intensive Programme (BIP)?</h4>
+  <ul>
+    <li>Combination of a <strong>short physical mobility</strong> (5–30 days) and a <strong>virtual phase</strong>.</li>
+    <li>At least <strong>three partner universities</strong> from different Erasmus+ programme countries cooperate.</li>
+    <li>Participants receive <strong>recognised credits</strong> (minimum workload equivalent to 3 ECTS).</li>
+    <li>Virtual phase is mandatory, but <strong>only the physical mobility</strong> is funded.</li>
+  </ul>
+
+  <h4 style="margin-top:1rem;">Eligibility (UHH students)</h4>
+  <ul>
+    <li>Enrolled at the University of Hamburg in a <strong>degree-seeking programme</strong> (no exchange students).</li>
+    <li>Adequate knowledge of the teaching language (English).</li>
+    <li>Good academic performance and clear motivation for the topic.</li>
+    <li>Participation within existing Erasmus+ cooperations between the partner universities.</li>
+  </ul>
+
+  <h4 style="margin-top:1rem;">Student funding (Erasmus+)</h4>
+  <p>Indicative funding rates for UHH students:</p>
+  <ul>
+    <li><strong>79 € per day</strong> for days 1–14 of the physical stay.</li>
+    <li>Up to <strong>2 travel days</strong> funded with 79 € per day.</li>
+    <li>Up to <strong>6 additional green travel days</strong> possible (also 79 € per day) when travelling sustainably.</li>
+    <li><strong>Top-up</strong> for fewer opportunities / special needs: once 100 € (5–14 days) or 150 € (15–30 days).</li>
+  </ul>
+
+  <h4 style="margin-top:1rem;">Staff funding (indicative)</h4>
+  <ul>
+    <li><strong>180 € per day</strong> for teaching days (5 days).</li>
+    <li>Approx. <strong>300 €</strong> total for two travel days.</li>
+    <li>Staff usually receive <strong>80% of the grant in advance</strong>, the remainder after completion.</li>
+  </ul>
+
+  <h4 style="margin-top:1rem;">Required documents (students)</h4>
+  <p><strong>Before mobility:</strong></p>
+  <ul>
+    <li>Initial email to the responsible person (e.g. Sonja Kanemaki / faculty Erasmus coordination)
+        to check available funds.</li>
+    <li>Application package: motivation letter, CV, transcript of records (or STiNE extract),
+        proof of language proficiency, current enrolment certificate.</li>
+    <li><strong>Digital Learning Agreement – Part I (Before Mobility)</strong> signed by:
+      student, UHH Erasmus coordinator, host university.</li>
+    <li><strong>Grant Agreement</strong> (original signed) submitted to Team Erasmus.</li>
+    <li>Green travel declaration (if applicable) and any top-up requests.</li>
+  </ul>
+
+  <p><strong>During mobility:</strong></p>
+  <ul>
+    <li>Host university signs the <strong>Confirmation of Stay (Part I &amp; II)</strong> with exact start
+        and end dates of the physical mobility.</li>
+    <li>Confirmation is uploaded in <em>Mobility Online</em>.</li>
+  </ul>
+
+  <p><strong>After mobility:</strong></p>
+  <ul>
+    <li>Completion of the online <strong>EU Survey</strong>.</li>
+    <li>Upload of the <strong>Transcript of Records</strong> and the final <strong>Confirmation of Stay</strong>.</li>
+    <li>After all documents are complete, the remaining financial support is paid out.</li>
+  </ul>
+
+  <p style="margin-top:0.75rem;">
+    <em>Note:</em> Detailed and legally binding information can be found on the official
+    Erasmus+ pages of the University of Hamburg and will be provided to selected participants.
+  </p>
+</section>
+
+  <section class="section" id="lecturers">
+    <h3>Lecturers & Partner Institutions</h3>
+    <div class="two-column">
+      <div>
+        <h4>University of Hamburg (Host)</h4>
+        <ul>
+          <li><strong>Prof. Dr. Olena Dubovyk</strong> – Chair of Terrestrial Remote Sensing</li>
+          <li><strong>Dr. Nima Ahmadian</strong> – [Your role, e.g. Research Associate / Lecturer]</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Partner Universities</h4>
+        <ul>
+          <li>University A – Country</li>
+          <li>University B – Country</li>
+          <li>University C – Country</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:0.75rem;">
+      Additional guest lecturers and experts from partner institutions will contribute to selected sessions.
+    </p>
+  </section>
+
+  <section class="section" id="practical">
+    <h3>Practical Information</h3>
+    <ul>
+      <li>Physical location: University of Hamburg, Faculty of Mathematics, Informatics and Natural Sciences.</li>
+      <li>Accommodation: Information and suggestions will be provided to selected participants.</li>
+      <li>Travel funding: Participants should contact their local Erasmus/International Office regarding Erasmus+ support.</li>
+      <li>Digital platforms: Online phase via [Zoom/Teams], learning materials via [Moodle/other].</li>
+    </ul>
+  </section>
+<section class="section" id="gallery">
+  <h3>Field Impressions & Course Atmosphere</h3>
+  <p>
+    The physical component of the BIP includes field-based demonstrations of drone-based
+    remote sensing and data collection in mountainous and agricultural environments.
+    Below are some example impressions from previous field activities.
+  </p>
+
+  <div class="two-column">
+    <figure class="card">
+      <img src="map_norway.jpg" alt="Topographic map with glacier and lake area marked" style="width:100%; border-radius:0.75rem; display:block; margin-bottom:0.5rem;">
+      <figcaption style="font-size:0.85rem;">
+        Example of a high-resolution topographic map showing glacier and lake environments
+        used for planning remote-sensing field campaigns.
+      </figcaption>
+    </figure>
+
+    <figure class="card">
+      <img src="uav_fieldwork_team.jpg" alt="Two people preparing an orange fixed-wing drone in a green valley" style="width:100%; border-radius:0.75rem; display:block; margin-bottom:0.5rem;">
+      <figcaption style="font-size:0.85rem;">
+        Preparation of a fixed-wing UAV for a remote-sensing survey in a mountain valley.
+      </figcaption>
+    </figure>
+
+    <figure class="card">
+      <img src="uav_in_field.jpg" alt="Orange fixed-wing drone standing on a grassy field with mountains in the background" style="width:100%; border-radius:0.75rem; display:block; margin-bottom:0.5rem;">
+      <figcaption style="font-size:0.85rem;">
+        Example of drone-based data collection in agricultural landscapes.
+      </figcaption>
+    </figure>
+
+    <figure class="card">
+      <img src="course_coordinator_portrait.jpg" alt="Portrait of a course coordinator in a red top in front of a grey background" style="width:100%; border-radius:0.75rem; display:block; margin-bottom:0.5rem;">
+      <figcaption style="font-size:0.85rem;">
+        Portrait of one of the course coordinators. Short bios of lecturers are provided
+        in the section above.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+  <section class="section" id="contact">
+    <h3>Contact</h3>
+    <p>
+      For questions about the course content and programme, please contact:
+    </p>
+    <p>
+      <strong>Prof. Dr. Olena Dubovyk</strong><br>
+      Chair of Terrestrial Remote Sensing, Institute of Geography<br>
+      University of Hamburg<br>
+      Email: <a href="mailto:EMAIL@uni-hamburg.de">EMAIL@uni-hamburg.de</a>
+    </p>
+    <p style="margin-top:0.75rem;">
+      For administrative questions (Erasmus, mobility, recognition of credits), please contact
+      your home university's Erasmus/International Office.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div>
+      &copy; <!-- YEAR --> University of Hamburg – Erasmus+ Blended Intensive Programme
+    </div>
+    <div>
+      Last update: DD Month YYYY
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
